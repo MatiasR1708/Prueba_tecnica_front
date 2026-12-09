@@ -1,0 +1,41 @@
+:root {
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #FF7A1A;
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121C;
+    --color-error: #FF6B6B;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+button {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+p {
+    color: var(--color-muted);
+}
+
+input:invalid:not(:placeholder-shown) {
+    border: 1px solid var(--color-error);
+}
+
+/* Móvil: una columna */
+.services-container {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+/* Escritorio: tres columnas */
+@media (min-width: 913px) {
+    .services-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
