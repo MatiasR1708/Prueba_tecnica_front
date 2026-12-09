@@ -2,6 +2,7 @@
 chat estoy realizando una prueba tecnica y necesito que me expliques en un lenguaje mas facil de entender toda la informacion de lo que debo hacer con la landing page que me estan pidiendo. Asi puedo entender mejor el flujo de trabajo que debo seguir para realizarla lo mas rapido que pueda ya que tengo un tiempo limitado (En este prompt adjunte el archivo de la prueba)
 
 **Respuesta:**
+
 # Guía para desarrollar tu prueba técnica – Vortiq Systems
 
 Ya revisé las 10 páginas de tu prueba técnica, incluyendo las imágenes del diseño que debes replicar.
@@ -59,7 +60,7 @@ Por ejemplo:
 Esto significa que cuando alguien haga clic en Nosotros, el navegador lo llevará a la sección que tenga:
 
 ```html
-<section id="about">
+<section id="about"></section>
 ```
 
 No necesitas crear diferentes archivos HTML.
@@ -80,6 +81,7 @@ La primera parte del título debe ir en naranja y la segunda en blanco.
 "Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable."
 
 **Formulario:**
+
 - Campo para introducir el correo electrónico.
 - Botón Suscribirme.
 
@@ -109,11 +111,11 @@ Tiene un título:
 
 Una descripción y tres servicios:
 
-| Servicio | ¿Qué significa? |
-|---|---|
-| Publicación | Revisar y publicar versiones del software con controles de calidad. |
-| Analítica | Medir el rendimiento de las aplicaciones. |
-| Acompañamiento | Asignar un auditor que ayude a resolver problemas. |
+| Servicio       | ¿Qué significa?                                                     |
+| -------------- | ------------------------------------------------------------------- |
+| Publicación    | Revisar y publicar versiones del software con controles de calidad. |
+| Analítica      | Medir el rendimiento de las aplicaciones.                           |
+| Acompañamiento | Asignar un auditor que ayude a resolver problemas.                  |
 
 Mi recomendación visual: utiliza tres tarjetas, una para cada servicio.
 
@@ -135,8 +137,8 @@ Ejemplo:
 
 ```html
 <details>
-    <summary>¿Cómo me registro?</summary>
-    <p>Déjanos tu correo y un asesor te contactará.</p>
+  <summary>¿Cómo me registro?</summary>
+  <p>Déjanos tu correo y un asesor te contactará.</p>
 </details>
 ```
 
@@ -206,20 +208,21 @@ Por tanto, debes utilizar naranja en lugar de verde lima.
 
 ### Colores obligatorios
 
-| Variable CSS | Color | Uso |
-|---|---|---|
-| `--color-bg` | `#0D121C` | Fondo general |
-| `--color-surface` | `#1C2333` | Tarjetas |
-| `--color-footer` | `#1E293B` | Footer |
-| `--color-accent` | `#FF7A1A` | Botones y destacados |
-| `--color-text` | `#FFFFFF` | Texto principal |
-| `--color-muted` | `#8A93A6` | Texto secundario |
-| `--color-on-accent` | `#0D121C` | Texto sobre naranja |
-| `--color-error` | `#FF6B6B` | Errores de formulario |
+| Variable CSS        | Color     | Uso                   |
+| ------------------- | --------- | --------------------- |
+| `--color-bg`        | `#0D121C` | Fondo general         |
+| `--color-surface`   | `#1C2333` | Tarjetas              |
+| `--color-footer`    | `#1E293B` | Footer                |
+| `--color-accent`    | `#FF7A1A` | Botones y destacados  |
+| `--color-text`      | `#FFFFFF` | Texto principal       |
+| `--color-muted`     | `#8A93A6` | Texto secundario      |
+| `--color-on-accent` | `#0D121C` | Texto sobre naranja   |
+| `--color-error`     | `#FF6B6B` | Errores de formulario |
 
 **Tipografía:** Inter, desde Google Fonts, con pesos 400, 500, 600 y 700.
 
 También debes utilizar:
+
 - Bordes redondeados de 999px para botones e inputs.
 - Bordes redondeados de 24px para tarjetas e imágenes.
 
@@ -248,14 +251,14 @@ vortiq-systems/
 
 Te explico para qué sirve cada archivo:
 
-| Archivo | Función |
-|---|---|
-| `index.html` | Toda la estructura y contenido de la landing. |
-| `styles.css` | Todos los estilos y diseños propios. |
-| `assets/img/` | Fotografías e imágenes. |
-| `assets/icons/` | Iconos SVG. |
-| `README.md` | Documentación del proyecto. |
-| `PROMPTS.md` | Documentación del uso de inteligencia artificial. |
+| Archivo         | Función                                           |
+| --------------- | ------------------------------------------------- |
+| `index.html`    | Toda la estructura y contenido de la landing.     |
+| `styles.css`    | Todos los estilos y diseños propios.              |
+| `assets/img/`   | Fotografías e imágenes.                           |
+| `assets/icons/` | Iconos SVG.                                       |
+| `README.md`     | Documentación del proyecto.                       |
+| `PROMPTS.md`    | Documentación del uso de inteligencia artificial. |
 
 No necesitas crear archivos JavaScript para el proyecto si sigues la regla de cero JavaScript.
 
@@ -269,41 +272,41 @@ No debes construir toda la página utilizando `<div>`.
 
 Debes utilizar etiquetas que representen correctamente cada contenido:
 
-| Etiqueta | Para qué utilizarla |
-|---|---|
-| `<header>` | Encabezado y navegación. |
-| `<nav>` | Menú de navegación. |
-| `<main>` | Contenido principal. |
-| `<section>` | Cada sección de la landing. |
+| Etiqueta    | Para qué utilizarla                                 |
+| ----------- | --------------------------------------------------- |
+| `<header>`  | Encabezado y navegación.                            |
+| `<nav>`     | Menú de navegación.                                 |
+| `<main>`    | Contenido principal.                                |
+| `<section>` | Cada sección de la landing.                         |
 | `<article>` | Tarjetas de testimonios o servicios independientes. |
-| `<form>` | Formularios de correo. |
-| `<footer>` | Pie de página. |
+| `<form>`    | Formularios de correo.                              |
+| `<footer>`  | Pie de página.                                      |
 
 Por ejemplo:
 
 ```html
 <header>
-    <nav>
-        <!-- Navegación -->
-    </nav>
+  <nav>
+    <!-- Navegación -->
+  </nav>
 </header>
 
 <main>
-    <section id="home">
-        <!-- Hero -->
-    </section>
+  <section id="home">
+    <!-- Hero -->
+  </section>
 
-    <section id="about">
-        <!-- Nosotros -->
-    </section>
+  <section id="about">
+    <!-- Nosotros -->
+  </section>
 
-    <section id="services">
-        <!-- Servicios -->
-    </section>
+  <section id="services">
+    <!-- Servicios -->
+  </section>
 </main>
 
 <footer>
-    <!-- Pie de página -->
+  <!-- Pie de página -->
 </footer>
 ```
 
@@ -315,15 +318,15 @@ No basta con que la página se vea bonita. Debes demostrar que sabes organizar e
 
 Te recomiendo esta distribución:
 
-| Sección | Herramienta recomendada |
-|---|---|
-| Header | Flexbox |
-| Hero | Flexbox |
-| Nosotros | Grid |
-| Servicios | Grid |
-| Preguntas y boletín | Grid |
-| Testimonios | Grid o Flexbox |
-| Footer | Flexbox |
+| Sección             | Herramienta recomendada |
+| ------------------- | ----------------------- |
+| Header              | Flexbox                 |
+| Hero                | Flexbox                 |
+| Nosotros            | Grid                    |
+| Servicios           | Grid                    |
+| Preguntas y boletín | Grid                    |
+| Testimonios         | Grid o Flexbox          |
+| Footer              | Flexbox                 |
 
 ¿Por qué?
 
@@ -338,14 +341,14 @@ En tu `styles.css`:
 
 ```css
 :root {
-    --color-bg: #0D121C;
-    --color-surface: #1C2333;
-    --color-footer: #1E293B;
-    --color-accent: #FF7A1A;
-    --color-text: #FFFFFF;
-    --color-muted: #8A93A6;
-    --color-on-accent: #0D121C;
-    --color-error: #FF6B6B;
+  --color-bg: #0d121c;
+  --color-surface: #1c2333;
+  --color-footer: #1e293b;
+  --color-accent: #ff7a1a;
+  --color-text: #ffffff;
+  --color-muted: #8a93a6;
+  --color-on-accent: #0d121c;
+  --color-error: #ff6b6b;
 }
 ```
 
@@ -353,12 +356,12 @@ Después puedes utilizarlos así:
 
 ```css
 body {
-    background-color: var(--color-bg);
-    color: var(--color-text);
+  background-color: var(--color-bg);
+  color: var(--color-text);
 }
 
 button {
-    background-color: var(--color-accent);
+  background-color: var(--color-accent);
 }
 ```
 
@@ -377,12 +380,14 @@ Primero diseñas la página para celulares y después adaptas el diseño para pa
 Por ejemplo:
 
 En celular:
+
 - Los servicios aparecen uno debajo del otro.
 - Las tarjetas ocupan todo el ancho disponible.
 - El menú debe adaptarse.
 - Los formularios deben ocupar el espacio disponible.
 
 En escritorio:
+
 - Los servicios aparecen en tres columnas.
 - Nosotros puede tener texto a la izquierda e imagen a la derecha.
 - Las preguntas frecuentes y el boletín pueden aparecer lado a lado.
@@ -396,16 +401,16 @@ Ejemplo:
 /* Estilos para celulares */
 
 .services-container {
-    display: grid;
-    grid-template-columns: 1fr;
+  display: grid;
+  grid-template-columns: 1fr;
 }
 
 /* Estilos para pantallas grandes */
 
 @media (min-width: 913px) {
-    .services-container {
-        grid-template-columns: repeat(3, 1fr);
-    }
+  .services-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 ```
 
@@ -489,10 +494,10 @@ Debes agregar una sección adicional llamada **Precios**.
 
 Tiene tres planes:
 
-| Plan | Precio |
-|---|---:|
-| Básico | 40 USD/mes |
-| Pro | 70 USD/mes |
+| Plan    |      Precio |
+| ------- | ----------: |
+| Básico  |  40 USD/mes |
+| Pro     |  70 USD/mes |
 | Empresa | 110 USD/mes |
 
 Cada tarjeta debe tener tres beneficios y un botón que lleve a las preguntas frecuentes (`#faq`).
@@ -510,6 +515,7 @@ Debes crear `PROMPTS.md`.
 Allí documentas entre 3 y 5 prompts que hayas utilizado durante la prueba.
 
 Por cada uno debes explicar:
+
 - Para qué utilizaste la IA.
 - Qué prompt escribiste.
 - Qué respuesta recibiste.
@@ -541,27 +547,27 @@ Esta es la parte que más quiero que tengas presente.
 
 La evaluación tiene 100 puntos obligatorios y 15 adicionales.
 
-| Apartado | Puntos |
-|---|---:|
-| Git y GitHub | 20 |
-| HTML y accesibilidad | 25 |
-| CSS y diseño | 25 |
-| Responsive | 20 |
-| README | 10 |
-| Tailwind o Bootstrap | +10 |
-| IA | +5 |
+| Apartado             | Puntos |
+| -------------------- | -----: |
+| Git y GitHub         |     20 |
+| HTML y accesibilidad |     25 |
+| CSS y diseño         |     25 |
+| Responsive           |     20 |
+| README               |     10 |
+| Tailwind o Bootstrap |    +10 |
+| IA                   |     +5 |
 
 Se aprueba con 70 puntos en el bloque obligatorio. Los puntos adicionales solamente cuentan si consigues al menos 60 puntos en el bloque principal. Prueba Tecnica.pdf
 
 Por eso, mi estrategia sería:
 
-| Tiempo | Actividad |
-|---|---|
-| 0:00 - 0:15 | Repositorio y estructura |
-| 0:15 - 0:55 | HTML completo |
-| 0:55 - 2:15 | CSS de todas las secciones |
-| 2:15 - 3:00 | Responsive y ajustes visuales |
-| 3:00 - 3:25 | Plus A y Plus B |
+| Tiempo      | Actividad                       |
+| ----------- | ------------------------------- |
+| 0:00 - 0:15 | Repositorio y estructura        |
+| 0:15 - 0:55 | HTML completo                   |
+| 0:55 - 2:15 | CSS de todas las secciones      |
+| 2:15 - 3:00 | Responsive y ajustes visuales   |
+| 3:00 - 3:25 | Plus A y Plus B                 |
 | 3:25 - 4:00 | GitHub Pages, README y revisión |
 
 No sacrifiques la landing principal por conseguir los puntos adicionales.
@@ -573,6 +579,7 @@ No sacrifiques la landing principal por conseguir los puntos adicionales.
 Para evitar que pierdas tiempo saltando de HTML a CSS y después regresando a modificar la estructura, te propongo este flujo:
 
 **FASE 1. Preparación**
+
 - Crear repositorio.
 - Clonar en VS Code.
 - Crear carpetas y archivos.
@@ -580,6 +587,7 @@ Para evitar que pierdas tiempo saltando de HTML a CSS y después regresando a mo
 - Configurar CSS y variables.
 
 **FASE 2. HTML**
+
 - Crear el header.
 - Crear el hero.
 - Crear nosotros.
@@ -591,6 +599,7 @@ Para evitar que pierdas tiempo saltando de HTML a CSS y después regresando a mo
 En esta fase nos concentramos exclusivamente en que toda la estructura esté completa.
 
 **FASE 3. CSS**
+
 - Configurar estilos generales.
 - Diseñar header y hero.
 - Diseñar las tarjetas.
@@ -598,6 +607,7 @@ En esta fase nos concentramos exclusivamente en que toda la estructura esté com
 - Aplicar colores, tipografía, espaciados y bordes.
 
 **FASE 4. Responsive**
+
 - Adaptar el menú.
 - Organizar las tarjetas.
 - Ajustar imágenes.
@@ -605,6 +615,7 @@ En esta fase nos concentramos exclusivamente en que toda la estructura esté com
 - Probar en celular y escritorio.
 
 **FASE 5. Entrega**
+
 - Implementar los puntos adicionales si hay tiempo.
 - Crear README.
 - Crear PROMPTS.md.
@@ -626,10 +637,6 @@ Y una última cosa: quiero que entiendas lo que estás escribiendo. Si utilizamo
 
 Así no solamente entregarás una landing page: demostrarás que sabes cómo construirla.
 
-
-
-
-
 **Prompt:**
 listo, ahora ayudame con una estructura inicial de esta pagina con el html, ya copie los estilos que me recomendaste para las variables reutilizables en el css con el root, body y button. Ademas necesito que me expliques porque llamaste --color muted, on accent y error; estos colores cuando debo utilizarlos y para que?
 
@@ -647,14 +654,14 @@ Ya tienes estas variables:
 
 ```css
 :root {
-    --color-bg: #0D121C;
-    --color-surface: #1C2333;
-    --color-footer: #1E293B;
-    --color-accent: #FF7A1A;
-    --color-text: #FFFFFF;
-    --color-muted: #8A93A6;
-    --color-on-accent: #0D121C;
-    --color-error: #FF6B6B;
+  --color-bg: #0d121c;
+  --color-surface: #1c2333;
+  --color-footer: #1e293b;
+  --color-accent: #ff7a1a;
+  --color-text: #ffffff;
+  --color-muted: #8a93a6;
+  --color-on-accent: #0d121c;
+  --color-error: #ff6b6b;
 }
 ```
 
@@ -677,7 +684,7 @@ Ejemplo:
 
 ```css
 p {
-    color: var(--color-muted);
+  color: var(--color-muted);
 }
 ```
 
@@ -696,7 +703,7 @@ Significa literalmente: color que se utiliza encima del color de acento.
 Recuerda que nuestro color de acento es naranja:
 
 ```css
---color-accent: #FF7A1A;
+--color-accent: #ff7a1a;
 ```
 
 Pero necesitamos otro color para que el texto dentro de los botones se pueda leer correctamente.
@@ -704,15 +711,15 @@ Pero necesitamos otro color para que el texto dentro de los botones se pueda lee
 Por eso tenemos:
 
 ```css
---color-on-accent: #0D121C;
+--color-on-accent: #0d121c;
 ```
 
 Ejemplo:
 
 ```css
 button {
-    background-color: var(--color-accent);
-    color: var(--color-on-accent);
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
 }
 ```
 
@@ -730,24 +737,25 @@ Por ejemplo:
 
 ```css
 input:invalid:not(:placeholder-shown) {
-    border: 1px solid var(--color-error);
+  border: 1px solid var(--color-error);
 }
 ```
 
 Esto permite mostrar un borde rojo cuando el correo no cumple con el formato esperado, siempre que el campo ya tenga contenido.
 
 También puedes utilizarlo para:
+
 - Mensajes de error.
 - Indicadores de campos incorrectos.
 - Estados de validación.
 
 **En resumen:**
 
-| Variable | Función | Ejemplo |
-|---|---|---|
-| `muted` | Información secundaria | Descripciones |
-| `on-accent` | Texto sobre naranja | Botones |
-| `error` | Indicar errores | Correo inválido |
+| Variable    | Función                | Ejemplo         |
+| ----------- | ---------------------- | --------------- |
+| `muted`     | Información secundaria | Descripciones   |
+| `on-accent` | Texto sobre naranja    | Botones         |
+| `error`     | Indicar errores        | Correo inválido |
 
 Estos nombres no son palabras reservadas de CSS. Son nombres que elegimos para identificar fácilmente la función de cada color.
 
@@ -776,392 +784,280 @@ Copia esta estructura. Está organizada para que después podamos diseñar cada 
 ```html
 <!DOCTYPE html>
 <html lang="es">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Vortiq Systems | Software confiable</title>
 
     <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- CSS propio -->
-    <link rel="stylesheet" href="css/styles.css">
-</head>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
 
-<body data-build="r1107">
-
+  <body data-build="r1107">
     <div class="kx-shell-07">
-
-        <!-- HEADER -->
-        <header class="header" id="home">
-
-            <nav class="navbar" aria-label="Navegación principal">
-
-                <a href="#home" class="logo">
-                    Vortiq Systems
-                </a>
-
-                <ul class="nav-links">
-                    <li><a href="#home">Inicio</a></li>
-                    <li><a href="#about">Nosotros</a></li>
-                    <li><a href="#services">Servicios</a></li>
-                    <li><a href="#faq">Preguntas</a></li>
-                    <li><a href="#testimonials">Testimonios</a></li>
-                </ul>
-
-            </nav>
-
-        </header>
-
-
-        <!-- CONTENIDO PRINCIPAL -->
-        <main>
-
-            <!-- HERO -->
-            <section class="hero">
-
-                <div class="hero-content">
-
-                    <h1>
-                        <span>Soluciones inteligentes para hacer crecer</span>
-                        tu negocio en línea
-                    </h1>
-
-                    <p>
-                        Auditamos tu código, detectamos riesgos antes de
-                        que lleguen a producción y te ayudamos a lanzar
-                        software confiable.
-                    </p>
-
-                    <form class="hero-form">
-
-                        <label for="hero-email">Correo electrónico</label>
-
-                        <input
-                            type="email"
-                            id="hero-email"
-                            name="email"
-                            placeholder="Ingresa tu correo"
-                            required
-                        >
-
-                        <button type="submit">
-                            Suscribirme
-                        </button>
-
-                    </form>
-
-                </div>
-
-            </section>
-
-
-            <!-- ABOUT -->
-            <section class="about" id="about">
-
-                <div class="about-content">
-
-                    <span class="section-label">Nosotros</span>
-
-                    <h2>
-                        El mejor lugar para auditar tu software
-                    </h2>
-
-                    <p>
-                        Combinamos revisiones humanas y herramientas
-                        automáticas para encontrar errores,
-                        vulnerabilidades y deuda técnica. Te entregamos
-                        un reporte claro, con prioridades y pasos
-                        concretos para corregir.
-                    </p>
-
-                    <a href="#services" class="about-link">
-                        Conoce más →
-                    </a>
-
-                </div>
-
-                <div class="about-image">
-                    <img
-                        src="assets/img/programmer.jpg"
-                        alt="Persona trabajando en programación"
-                    >
-                </div>
-
-            </section>
-
-
-            <!-- SERVICES -->
-            <section class="services" id="services">
-
-                <div class="section-heading">
-
-                    <span class="section-label">Cómo funciona</span>
-
-                    <h2>
-                        Acompañamos a equipos en toda Latinoamérica
-                    </h2>
-
-                    <p>
-                        Startups, agencias y áreas de TI confían en
-                        nosotros para mantener su software sano
-                        mientras crecen.
-                    </p>
-
-                </div>
-
-                <div class="services-container">
-
-                    <article class="service-card">
-
-                        <h3>Publicación</h3>
-
-                        <p>
-                            Planea, revisa y publica cada versión
-                            con controles de calidad automáticos.
-                        </p>
-
-                    </article>
-
-
-                    <article class="service-card">
-
-                        <h3>Analítica</h3>
-
-                        <p>
-                            Mide el rendimiento de tu aplicación
-                            y recibe reportes fáciles de entender.
-                        </p>
-
-                    </article>
-
-
-                    <article class="service-card">
-
-                        <h3>Acompañamiento</h3>
-
-                        <p>
-                            Un auditor asignado resuelve tus dudas
-                            y revisa contigo cada hallazgo.
-                        </p>
-
-                    </article>
-
-                </div>
-
-            </section>
-
-
-            <!-- FAQ + NEWSLETTER -->
-            <section class="faq-newsletter" id="faq">
-
-                <div class="faq-content">
-
-                    <span class="section-label">
-                        Preguntas frecuentes
-                    </span>
-
-                    <h2>Resolvemos tus dudas</h2>
-
-                    <details>
-                        <summary>
-                            ¿Cómo me registro en el servicio?
-                        </summary>
-
-                        <p>
-                            Déjanos tu correo y un asesor te contactará
-                            en menos de 24 horas.
-                        </p>
-                    </details>
-
-
-                    <details>
-                        <summary>
-                            ¿Qué debo preparar antes de empezar?
-                        </summary>
-
-                        <p>
-                            Acceso de lectura a tu repositorio y una
-                            breve descripción de tu producto.
-                        </p>
-                    </details>
-
-
-                    <details>
-                        <summary>
-                            ¿Mi empresa necesita un equipo técnico propio?
-                        </summary>
-
-                        <p>
-                            No. Nuestro reporte está pensado para que
-                            cualquier persona del negocio entienda
-                            las prioridades.
-                        </p>
-                    </details>
-
-                </div>
-
-
-                <div class="newsletter-content">
-
-                    <h2>¿Cómo podemos ayudarte?</h2>
-
-                    <p>
-                        Suscríbete a nuestro boletín y recibe novedades
-                        sobre seguridad y buenas prácticas.
-                    </p>
-
-                    <form class="newsletter-form">
-
-                        <label for="newsletter-email">
-                            Correo electrónico
-                        </label>
-
-                        <input
-                            type="email"
-                            id="newsletter-email"
-                            name="email"
-                            placeholder="Ingresa tu correo"
-                            required
-                        >
-
-                        <button type="submit">
-                            Suscribirme
-                        </button>
-
-                    </form>
-
-                </div>
-
-            </section>
-
-
-            <!-- TESTIMONIALS -->
-            <section class="testimonials" id="testimonials">
-
-                <div class="section-heading">
-
-                    <span class="section-label">Testimonios</span>
-
-                    <h2>Lo que dicen nuestros clientes</h2>
-
-                </div>
-
-
-                <div class="testimonials-container">
-
-                    <article class="testimonial-card" id="testimonial-1">
-
-                        <div class="testimonial-user">
-
-                            <h3>Amelia Ortiz</h3>
-
-                            <span>Gerente general</span>
-
-                        </div>
-
-                        <p>
-                            Encontraron en una semana problemas que
-                            llevábamos meses sin ver. El reporte fue
-                            clarísimo.
-                        </p>
-
-                    </article>
-
-
-                    <article class="testimonial-card" id="testimonial-2">
-
-                        <div class="testimonial-user">
-
-                            <h3>Jacobo Restrepo</h3>
-
-                            <span>CTO</span>
-
-                        </div>
-
-                        <p>
-                            Su revisión nos ayudó a lanzar la nueva
-                            versión sin incidentes. Ahora auditamos
-                            cada trimestre.
-                        </p>
-
-                    </article>
-
-
-                    <article class="testimonial-card" id="testimonial-3">
-
-                        <div class="testimonial-user">
-
-                            <h3>Mariana Quintero</h3>
-
-                            <span>Líder de producto</span>
-
-                        </div>
-
-                        <p>
-                            Por fin un reporte técnico que todo el
-                            equipo entiende. Las prioridades quedaron
-                            claras desde el día uno.
-                        </p>
-
-                    </article>
-
-                </div>
-
-
-                <!-- Indicadores de navegación -->
-
-                <div class="testimonial-indicators"
-                     aria-label="Navegación de testimonios">
-
-                    <a href="#testimonial-1"
-                       aria-label="Ver testimonio de Amelia"></a>
-
-                    <a href="#testimonial-2"
-                       aria-label="Ver testimonio de Jacobo"></a>
-
-                    <a href="#testimonial-3"
-                       aria-label="Ver testimonio de Mariana"></a>
-
-                </div>
-
-            </section>
-
-        </main>
-
-
-        <!-- FOOTER -->
-        <footer class="footer">
-
-            <div class="footer-content">
-
-                <p>
-                    © 2026 Vortiq Systems. Todos los derechos reservados.
-                </p>
-
-                <nav aria-label="Navegación del pie de página">
-
-                    <a href="#about">Nosotros</a>
-
-                    <a href="#services">Servicios</a>
-
-                    <a href="#testimonials">Testimonios</a>
-
-                    <a href="#home">Volver arriba ↑</a>
-
-                </nav>
-
-            </div>
-
-        </footer>
-
+      <!-- HEADER -->
+      <header class="header" id="home">
+        <nav class="navbar" aria-label="Navegación principal">
+          <a href="#home" class="logo"> Vortiq Systems </a>
+
+          <ul class="nav-links">
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#about">Nosotros</a></li>
+            <li><a href="#services">Servicios</a></li>
+            <li><a href="#faq">Preguntas</a></li>
+            <li><a href="#testimonials">Testimonios</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- CONTENIDO PRINCIPAL -->
+      <main>
+        <!-- HERO -->
+        <section class="hero">
+          <div class="hero-content">
+            <h1>
+              <span>Soluciones inteligentes para hacer crecer</span>
+              tu negocio en línea
+            </h1>
+
+            <p>
+              Auditamos tu código, detectamos riesgos antes de que lleguen a
+              producción y te ayudamos a lanzar software confiable.
+            </p>
+
+            <form class="hero-form">
+              <label for="hero-email">Correo electrónico</label>
+
+              <input
+                type="email"
+                id="hero-email"
+                name="email"
+                placeholder="Ingresa tu correo"
+                required
+              />
+
+              <button type="submit">Suscribirme</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+          <div class="about-content">
+            <span class="section-label">Nosotros</span>
+
+            <h2>El mejor lugar para auditar tu software</h2>
+
+            <p>
+              Combinamos revisiones humanas y herramientas automáticas para
+              encontrar errores, vulnerabilidades y deuda técnica. Te entregamos
+              un reporte claro, con prioridades y pasos concretos para corregir.
+            </p>
+
+            <a href="#services" class="about-link"> Conoce más → </a>
+          </div>
+
+          <div class="about-image">
+            <img
+              src="assets/img/programmer.jpg"
+              alt="Persona trabajando en programación"
+            />
+          </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services" id="services">
+          <div class="section-heading">
+            <span class="section-label">Cómo funciona</span>
+
+            <h2>Acompañamos a equipos en toda Latinoamérica</h2>
+
+            <p>
+              Startups, agencias y áreas de TI confían en nosotros para mantener
+              su software sano mientras crecen.
+            </p>
+          </div>
+
+          <div class="services-container">
+            <article class="service-card">
+              <h3>Publicación</h3>
+
+              <p>
+                Planea, revisa y publica cada versión con controles de calidad
+                automáticos.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <h3>Analítica</h3>
+
+              <p>
+                Mide el rendimiento de tu aplicación y recibe reportes fáciles
+                de entender.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <h3>Acompañamiento</h3>
+
+              <p>
+                Un auditor asignado resuelve tus dudas y revisa contigo cada
+                hallazgo.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- FAQ + NEWSLETTER -->
+        <section class="faq-newsletter" id="faq">
+          <div class="faq-content">
+            <span class="section-label"> Preguntas frecuentes </span>
+
+            <h2>Resolvemos tus dudas</h2>
+
+            <details>
+              <summary>¿Cómo me registro en el servicio?</summary>
+
+              <p>
+                Déjanos tu correo y un asesor te contactará en menos de 24
+                horas.
+              </p>
+            </details>
+
+            <details>
+              <summary>¿Qué debo preparar antes de empezar?</summary>
+
+              <p>
+                Acceso de lectura a tu repositorio y una breve descripción de tu
+                producto.
+              </p>
+            </details>
+
+            <details>
+              <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+
+              <p>
+                No. Nuestro reporte está pensado para que cualquier persona del
+                negocio entienda las prioridades.
+              </p>
+            </details>
+          </div>
+
+          <div class="newsletter-content">
+            <h2>¿Cómo podemos ayudarte?</h2>
+
+            <p>
+              Suscríbete a nuestro boletín y recibe novedades sobre seguridad y
+              buenas prácticas.
+            </p>
+
+            <form class="newsletter-form">
+              <label for="newsletter-email"> Correo electrónico </label>
+
+              <input
+                type="email"
+                id="newsletter-email"
+                name="email"
+                placeholder="Ingresa tu correo"
+                required
+              />
+
+              <button type="submit">Suscribirme</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials" id="testimonials">
+          <div class="section-heading">
+            <span class="section-label">Testimonios</span>
+
+            <h2>Lo que dicen nuestros clientes</h2>
+          </div>
+
+          <div class="testimonials-container">
+            <article class="testimonial-card" id="testimonial-1">
+              <div class="testimonial-user">
+                <h3>Amelia Ortiz</h3>
+
+                <span>Gerente general</span>
+              </div>
+
+              <p>
+                Encontraron en una semana problemas que llevábamos meses sin
+                ver. El reporte fue clarísimo.
+              </p>
+            </article>
+
+            <article class="testimonial-card" id="testimonial-2">
+              <div class="testimonial-user">
+                <h3>Jacobo Restrepo</h3>
+
+                <span>CTO</span>
+              </div>
+
+              <p>
+                Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                Ahora auditamos cada trimestre.
+              </p>
+            </article>
+
+            <article class="testimonial-card" id="testimonial-3">
+              <div class="testimonial-user">
+                <h3>Mariana Quintero</h3>
+
+                <span>Líder de producto</span>
+              </div>
+
+              <p>
+                Por fin un reporte técnico que todo el equipo entiende. Las
+                prioridades quedaron claras desde el día uno.
+              </p>
+            </article>
+          </div>
+
+          <!-- Indicadores de navegación -->
+
+          <div
+            class="testimonial-indicators"
+            aria-label="Navegación de testimonios"
+          >
+            <a href="#testimonial-1" aria-label="Ver testimonio de Amelia"></a>
+
+            <a href="#testimonial-2" aria-label="Ver testimonio de Jacobo"></a>
+
+            <a href="#testimonial-3" aria-label="Ver testimonio de Mariana"></a>
+          </div>
+        </section>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="footer-content">
+          <p>© 2026 Vortiq Systems. Todos los derechos reservados.</p>
+
+          <nav aria-label="Navegación del pie de página">
+            <a href="#about">Nosotros</a>
+
+            <a href="#services">Servicios</a>
+
+            <a href="#testimonials">Testimonios</a>
+
+            <a href="#home">Volver arriba ↑</a>
+          </nav>
+        </div>
+      </footer>
     </div>
-
-</body>
+  </body>
 </html>
 ```
 
@@ -1181,17 +1077,15 @@ Por eso organizamos:
 
 ```html
 <body>
+  <header></header>
 
-    <header></header>
+  <main>
+    <section></section>
+    <section></section>
+    <section></section>
+  </main>
 
-    <main>
-        <section></section>
-        <section></section>
-        <section></section>
-    </main>
-
-    <footer></footer>
-
+  <footer></footer>
 </body>
 ```
 
@@ -1202,7 +1096,7 @@ Porque estamos dividiendo nuestra página en diferentes áreas temáticas.
 Por ejemplo:
 
 ```html
-<section class="services" id="services">
+<section class="services" id="services"></section>
 ```
 
 - `section`: indica que es una sección.
@@ -1220,7 +1114,7 @@ Por ejemplo, el testimonio de Amelia tiene sentido por sí solo, independienteme
 Por eso es apropiado utilizar:
 
 ```html
-<article class="testimonial-card">
+<article class="testimonial-card"></article>
 ```
 
 ### D. ¿Por qué utilizamos `<details>` y `<summary>`?
@@ -1259,7 +1153,8 @@ Incluí:
 
 ```html
 <body data-build="r1107">
-    <div class="kx-shell-07">
+  <div class="kx-shell-07"></div>
+</body>
 ```
 
 No es una convención habitual de HTML. Es un requisito específico del documento que debes respetar.
@@ -1282,3 +1177,93 @@ Después pasaremos a construir el CSS.
 **Nuestro siguiente objetivo será conseguir que el Hero y el Header se parezcan a la referencia del PDF.** Empezaremos por ahí porque son los primeros elementos que verá quien evalúe tu landing.
 
 Y recuerda: quiero que entiendas cada decisión que tomamos, no simplemente que copies código.
+
+
+
+
+**PROMTP:**
+creame una imagen llamativa para el proyecto teniendo en cuenta el contexto y de que se trata. Me gustan los diseños minimalistas
+
+**RESPUESTA:**
+Generated image 1
+
+La imagen está pensada para la sección Nosotros de Vortiq Systems, aunque también podría funcionar como imagen principal del Hero.
+
+La dirección visual combina:
+
+```
+Minimalismo tecnológico.
+Fondo oscuro.
+Iluminación naranja.
+Auditoría y seguridad del software.
+Estética profesional y moderna.
+```
+
+Para incorporarla al proyecto:
+
+```
+Guárdala dentro de assets/img/.
+Puedes llamarla software-audit.png.
+Enlázala desde tu HTML:
+```
+
+Mi recomendación: utiliza esta imagen en Nosotros y deja el Hero más limpio, con protagonismo para el título y el formulario. Así conseguirás una landing minimalista sin saturar la pantalla.
+
+
+
+
+**PROMPT:**
+Voy a dejar entonces esta en el hero pero quiero que me crees otra para el branding de la marca, para ponerla en el title y al lado de Vortiq systems en el nav
+
+
+**RESPUESTA:**
+Generated image 1
+
+Te propongo este branding para Vortiq Systems: una identidad minimalista, tecnológica y profesional, utilizando el naranja oficial #FF7A1A como elemento distintivo.
+
+Para integrarlo en tu proyecto:
+1. Logo en la navegación
+
+Guárdalo en:
+assets/
+└── img/
+    └── vortiq-logo.png
+
+En tu HTML:
+
+<a href="#home" class="logo">
+    <img src="assets/img/vortiq-logo.png" alt="Vortiq Systems">
+</a>
+
+2. Favicon (icono de la pestaña)
+
+Te recomiendo utilizar únicamente el símbolo de la V, sin el texto, para que sea reconocible en tamaños pequeños.
+
+Cuando tengas esa versión, guárdala como:
+assets/img/favicon.png
+
+Y agrega dentro de <head>:
+
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+Consejo de diseño: utiliza el logo completo en el navbar y el símbolo de la V como favicon. Así mantendrás una identidad visual consistente.
+
+
+
+**PROMPT:**
+pasame el Favicon entonces
+
+
+**RESPUESTA:**
+Generated image 1
+
+Aquí tienes el favicon de Vortiq Systems, utilizando el símbolo V y el naranja oficial de la marca.
+
+Guárdalo en:
+assets/img/favicon.png
+
+Y agrégalo dentro del <head> de tu HTML:
+
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+Así aparecerá el símbolo de Vortiq en la pestaña del navegador.

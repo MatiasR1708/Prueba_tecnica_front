@@ -39,3 +39,6 @@ input:invalid:not(:placeholder-shown) {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+.nav-links{
+    
+}
