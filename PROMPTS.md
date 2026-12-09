@@ -1267,3 +1267,248 @@ Y agrégalo dentro del <head> de tu HTML:
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 
 Así aparecerá el símbolo de Vortiq en la pestaña del navegador.
+
+
+
+**PROMPT:**
+creo quw ya quedo responsive, ahora me gustaria que se diferenciaran mas cada seccion de la otra, que el footer por ejemplo tenga un bg diferente y aplicar espacios entre las secciones ya qu eestan muy pegadas y no se diferencian bien. o dime si hay algo mas funcional por desarrollar primero. Ya se, falto que pidieeron hacer como un carrusel para las opiniones de las personas pero sin framework ni nada, que como propondriamos hacer eso
+
+
+**RESPUESTA:**
+¡Bien! Si ya tienes el responsive funcionando, estás entrando en la etapa de pulir la presentación y completar los requisitos que faltan.
+
+Yo lo haría en este orden:
+
+1. **Carrusel de testimonios:** completar el requisito funcional que falta.
+2. **Separación visual de secciones:** mejorar fondos, espacios y jerarquía.
+3. **Footer:** darle un fondo diferente y organizar mejor sus elementos.
+4. **Revisión final:** comprobar responsive, enlaces, formularios, accesibilidad y validación HTML.
+
+Sobre el carrusel, hay algo importante: **no necesitamos JavaScript ni frameworks** para proponer una solución que cumpla con la idea del ejercicio.
+
+## 1. Primero: el carrusel de testimonios
+
+Revisé nuevamente las instrucciones. Hay un detalle importante: el documento pide que, **sin JavaScript, las flechas de anterior/siguiente se reemplacen por tres indicadores circulares** que enlacen a `#testimonial-1`, `#testimonial-2` y `#testimonial-3`. 
+
+Además, el documento tiene una contradicción: en las reglas generales prohíbe JavaScript, pero en el apartado responsive menciona crear `js/main.js`. Yo respetaría la regla general de cero JavaScript y haría el carrusel con HTML y CSS. 
+
+### ¿Cómo lo construiría?
+
+La idea es utilizar **CSS Scroll Snap**:
+
+- Los testimonios se colocan horizontalmente.
+- El usuario puede desplazarse entre ellos.
+- Cada testimonio ocupa el espacio de una tarjeta.
+- Los tres indicadores permiten saltar directamente a cada opinión.
+- La transición de desplazamiento es suave.
+
+Si tienes esta estructura:
+
+```html
+<section class="testimonials" id="testimonials">
+    <h2>Lo que dicen nuestros clientes</h2>
+
+    <div class="testimonials-container">
+        <article class="testimonial-card" id="testimonial-1">
+            <!-- Amelia Ortiz -->
+        </article>
+
+        <article class="testimonial-card" id="testimonial-2">
+            <!-- Jacobo Restrepo -->
+        </article>
+
+        <article class="testimonial-card" id="testimonial-3">
+            <!-- Mariana Quintero -->
+        </article>
+    </div>
+
+    <div class="testimonial-indicators">
+        <a href="#testimonial-1" aria-label="Ver testimonio de Amelia"></a>
+        <a href="#testimonial-2" aria-label="Ver testimonio de Jacobo"></a>
+        <a href="#testimonial-3" aria-label="Ver testimonio de Mariana"></a>
+    </div>
+</section>
+```
+
+Puedes construir el comportamiento con este CSS:
+
+```css
+.testimonials-container {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.testimonial-card {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+}
+
+.testimonial-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.testimonial-indicators a {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--color-muted);
+}
+
+.testimonial-indicators a:hover,
+.testimonial-indicators a:focus-visible {
+    background-color: var(--color-accent);
+}
+```
+
+Esto permite desplazarse horizontalmente y saltar a cada testimonio mediante los indicadores. No es un carrusel automático, pero sí una solución navegable sin JavaScript.
+
+**Antes de implementarlo**, quiero revisar cómo tienes actualmente tus testimonios para adaptar el código a tus clases y no dañar lo que ya funciona.
+
+## 2. Diferenciar visualmente las secciones
+
+Aquí sí podemos mejorar bastante la presentación.
+
+Tu documento ya define un color específico para el footer:
+
+- Fondo general: `#0D121C`.
+- Tarjetas: `#1C2333`.
+- Footer: `#1E293B`.
+
+Aprovecharía esos colores para crear contraste sin introducir colores nuevos. Prueba Tecnica.pdf
+
+Por ejemplo:
+
+```css
+section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.footer {
+    background-color: var(--color-footer);
+    padding: 50px 24px;
+}
+```
+
+También puedes utilizar fondos alternados para algunas secciones, siempre respetando la paleta.
+
+## 3. ¿Qué desarrollaría después?
+
+Mi orden sería:
+
+| Prioridad | Tarea | Importancia |
+|---|---|---|
+| 1 | Carrusel de testimonios | Requisito pendiente |
+| 2 | Espaciado y separación visual | Calidad del diseño |
+| 3 | Footer | Completar diseño |
+| 4 | Estados hover y focus-visible | Accesibilidad |
+| 5 | Validación HTML y responsive | Revisión final |
+| 6 | README, capturas y GitHub Pages | Entrega |
+
+**Mi propuesta:** empecemos por los testimonios. Pásame el HTML y CSS que tienes actualmente para esa sección y construimos el carrusel sobre tu propio código. Después hacemos el acabado visual de toda la página.
+
+(ESTE CSS NO LO APLIQUE PORQUE SE ME OLVIDO, APLIQUE EL OTRO QUE VA A ESTAR EN EL OTRO PROMPT)
+
+**PROMPT**
+NO TENGO NINGUN CSS CON TESTIMONIALS
+
+
+
+**RESPUESTA:**
+¡No pasa nada! Entonces vamos a crearlo desde cero. De hecho, es normal que todavía no tengas esos estilos si apenas estás construyendo la sección.
+
+Agrega este bloque al final de tu `css/styles.css`:
+
+### 1. Estilos generales de testimonios
+
+```css
+/* TESTIMONIALS */
+
+.testimonials {
+    padding: 80px 24px;
+}
+
+.testimonials-container {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    gap: 20px;
+    scrollbar-width: none;
+}
+
+.testimonial-card {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    background-color: var(--color-surface);
+    padding: 30px;
+    border-radius: 24px;
+}
+
+.testimonial-user {
+    margin-bottom: 20px;
+}
+
+.testimonial-user h3 {
+    color: var(--color-text);
+}
+
+.testimonial-user span {
+    color: var(--color-muted);
+}
+
+.testimonial-card p {
+    color: var(--color-text);
+    line-height: 1.6;
+}
+```
+
+### 2. Indicadores de navegación
+
+```css
+.testimonial-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.testimonial-indicators a {
+    display: block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--color-muted);
+    transition: background-color 0.3s ease;
+}
+
+.testimonial-indicators a:hover,
+.testimonial-indicators a:focus-visible,
+.testimonial-indicators a[aria-current="true"] {
+    background-color: var(--color-accent);
+}
+```
+
+### 3. Responsive
+
+```css
+@media (min-width: 913px) {
+    .testimonials-container {
+        gap: 24px;
+    }
+
+    .testimonial-card {
+        flex: 0 0 calc((100% - 48px) / 3);
+    }
+}
+```
+
+**Una aclaración importante:** con estos estilos tendrás tres tarjetas visibles en escritorio y desplazamiento horizontal en móvil. Los indicadores enlazan a cada testimonio, aunque el indicador activo no cambiará automáticamente.
+
+Vamos a probar primero esta versión. Si algo se desborda o las tarjetas no se comportan como esperamos, lo corregimos antes de seguir con el diseño visual.
