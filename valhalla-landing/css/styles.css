@@ -39,6 +39,135 @@ input:invalid:not(:placeholder-shown) {
         grid-template-columns: repeat(3, 1fr);
     }
 }
-.nav-links{
+
+/* Focus y hover para la pagina*/
+a {
+    color: var(--color-muted);
+    font-weight: 500;
+    transition: color 0.4s ease;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: var(--color-accent);
+}
+
+a:focus{
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* Diseño responsive*/
+* {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    width: 100%;
+    min-width: 320px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
     
+}
+
+.kx-shell-07 {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+    border-radius: 10%;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+@media (max-width: 912px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 24px;
+}
+
+@media (min-width: 913px) {
+    .about {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.faq-newsletter {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+@media (min-width: 913px) {
+    .faq-newsletter {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.services {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+@media (min-width: 913px) {
+    .services {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.services-container{
+    display: flex;
+    flex-direction: column;
 }
